@@ -35,8 +35,9 @@ paths:
           required: true
           description: >-
             The company's career board name, usually the company name in
-            lowercase, for example airbnb, stripe or palantir. Required unless
-            url is given.
+            lowercase, for example airbnb, stripe or palantir. A display name
+            with spaces or punctuation is tried as the joined and the hyphenated
+            name. Required unless url is given.
           example: airbnb
         - name: keyword
           in: query
