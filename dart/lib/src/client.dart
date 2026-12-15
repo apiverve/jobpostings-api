@@ -49,7 +49,7 @@ final _formatPatterns = {
 /// For more information, visit: https://apiverve.com/marketplace/jobpostings?utm_source=dart&utm_medium=referral&utm_content=readme
 ///
 /// Parameters:
-/// * [company] (required) - The company's career board name, usually the company name in lowercase, for example airbnb, stripe or palantir. Required unless url is given. [maxLength: 100]
+/// * [company] (required) - The company's career board name, usually the company name in lowercase, for example airbnb, stripe or palantir. A display name with spaces or punctuation is tried as the joined and the hyphenated name. Required unless url is given. [maxLength: 100]
 /// * [keyword] - Return only jobs whose title, department or team contains every word given, for example engineer or product designer. [maxLength: 100]
 /// * [location] - Return only jobs with a location containing this text, for example London, New York or Germany. [maxLength: 100]
 /// * [remote] - true returns only jobs open to remote work; false only jobs that are not.
