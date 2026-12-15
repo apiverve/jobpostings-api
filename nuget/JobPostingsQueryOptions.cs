@@ -11,7 +11,7 @@ namespace APIVerve.API.JobPostings
     public class JobPostingsQueryOptions
     {
         /// <summary>
-        /// The company's career board name, usually the company name in lowercase, for example airbnb, stripe or palantir. Required unless url is given.
+        /// The company's career board name, usually the company name in lowercase, for example airbnb, stripe or palantir. A display name with spaces or punctuation is tried as the joined and the hyphenated name. Required unless url is given.
         /// </summary>
         [JsonProperty("company")]
         public string Company { get; set; }
